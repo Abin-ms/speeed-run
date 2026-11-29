@@ -37,7 +37,8 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
-    'todoos' # registering an app 
+    'todoos', # registering an app 
+    'todo2'
 ]
 
 MIDDLEWARE = [
