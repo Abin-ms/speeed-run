@@ -4,5 +4,7 @@ print("Sum of {} and {} = {}".format(num1,num2,num1+num2))
 print("Difference of {} and {} = {}".format(num1,num2,num1-num2))
 print("Product of {} and {} = {}".format(num1,num2,num1*num2))
 print("Division of {} and {} = {}".format(num1,num2,num1/num2))
-print()
+print("shiiiii")
+print("Shiiiii againnnn")
+print("shhhiiii once moreeee")
 

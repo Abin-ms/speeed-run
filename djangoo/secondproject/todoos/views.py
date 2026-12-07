@@ -5,7 +5,7 @@ from .forms import personform , TodoForm
 from .models import Todo , Person
 # Create your views here.
 
-def homme(requese):
+def homme(request):
     return HttpResponse("Home pageee")
 
 def hello_world_view(request):
