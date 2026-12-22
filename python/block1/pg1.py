@@ -12,3 +12,4 @@ print("Shiiiiii again , i fkin started to hate thiss shiiiiiiiiiiiiiiiiiiiiiiite
 print("fkkkkk")
 print("")
 print("EVRSTDADTBTANKEEVR")
+print()
